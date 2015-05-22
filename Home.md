@@ -9,7 +9,7 @@
 [ChangeLog](https://github.com/djouallah/xer-reader/wiki#change-log)
 [Disclaimer](https://github.com/djouallah/xer-reader/wiki#disclaimer)
 
-![http://xer-reader.googlecode.com/svn/trunk/Gantt.png](https://github.com/djouallah/xer-reader/blob/master/Gantt.png)
+![http://xer-reader.googlecode.com/svn/trunk/Gantt.png](https://github.com/djouallah/xer-reader/blob/wiki/Gantt.png)
 
 
 ---
@@ -21,12 +21,12 @@
 ---
 
 
-![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](https://github.com/djouallah/xer-reader/blob/master/Mile.jpg)
+![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](https://github.com/djouallah/xer-reader/blob/wiki/Mile.jpg)
 
 
 ---
 
-![http://xer-reader.googlecode.com/svn/trunk/Tables.png](https://github.com/djouallah/xer-reader/blob/master/Tables.png)
+![http://xer-reader.googlecode.com/svn/trunk/Tables.png](https://github.com/djouallah/xer-reader/blob/wiki/Tables.png)
 
 
 
