@@ -36,18 +36,18 @@ XER READER , a free Primavera viewer, is an Excel Macro that reads an xer and :
 ---
 
 
-![http://xer-reader.googlecode.com/svn/trunk/Dashboard.png](http://xer-reader.googlecode.com/svn/trunk/Dashboard.png)
+![http://xer-reader.googlecode.com/svn/trunk/Dashboard.png](https://github.com/djouallah/xer-reader/blob/master/Dashboard.png)
 
 
 ---
 
 
-![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](http://xer-reader.googlecode.com/svn/trunk/Mile.jpg)
+![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](https://github.com/djouallah/xer-reader/blob/master/Mile.png)
 
 
 ---
 
-![http://xer-reader.googlecode.com/svn/trunk/Tables.png](http://xer-reader.googlecode.com/svn/trunk/Tables.png)
+![http://xer-reader.googlecode.com/svn/trunk/Tables.png](https://github.com/djouallah/xer-reader/blob/master/Tables.png)
 
 
 
