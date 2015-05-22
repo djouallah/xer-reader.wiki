@@ -42,7 +42,7 @@ XER READER , a free Primavera viewer, is an Excel Macro that reads an xer and :
 ---
 
 
-![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](https://github.com/djouallah/xer-reader/blob/master/Mile.png)
+![http://xer-reader.googlecode.com/svn/trunk/Mile.jpg](https://github.com/djouallah/xer-reader/blob/master/Mile.jpg)
 
 
 ---
