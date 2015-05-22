@@ -25,7 +25,7 @@ XER READER , a free Primavera viewer, is an Excel Macro that reads an xer and :
 ---
 
 **Contents** :
-[How it Works](http://code.google.com/p/xer-reader/#How_it_Works)
+[How it Works](https://github.com/djouallah/xer-reader/wiki/#How_it_Works)
 [Useful Links](http://code.google.com/p/xer-reader/#Useful_Links)
 [ChangeLog](http://code.google.com/p/xer-reader/#Change_Log)
 [Disclaimer](http://code.google.com/p/xer-reader/#Disclaimer)
