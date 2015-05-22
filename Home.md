@@ -5,9 +5,9 @@
 
 **Contents** :
 [How it Works](https://github.com/djouallah/xer-reader/wiki#how-it-works)
-[Useful Links](http://code.google.com/p/xer-reader/#Useful_Links)
-[ChangeLog](http://code.google.com/p/xer-reader/#Change_Log)
-[Disclaimer](http://code.google.com/p/xer-reader/#Disclaimer)
+[Useful Links](https://github.com/djouallah/xer-reader/wiki#Useful_Links)
+[ChangeLog](https://github.com/djouallah/xer-reader/wiki#Change_Log)
+[Disclaimer](https://github.com/djouallah/xer-reader/wiki#Disclaimer)
 
 ![http://xer-reader.googlecode.com/svn/trunk/Gantt.png](https://github.com/djouallah/xer-reader/blob/master/Gantt.png)
 
