@@ -15,7 +15,7 @@
 ---
 
 
-![http://xer-reader.googlecode.com/svn/trunk/Dashboard.png](https://github.com/djouallah/xer-reader/blob/master/Dashboard.png)
+![http://xer-reader.googlecode.com/svn/trunk/Dashboard.png](https://github.com/djouallah/xer-reader/blob/wiki/Dashboard.png)
 
 
 ---
