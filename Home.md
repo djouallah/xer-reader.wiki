@@ -4,7 +4,7 @@
 
 
 **Contents** :
-[How it Works](https://github.com/djouallah/xer-reader/wiki/#How_it_Works)
+[How it Works](https://github.com/djouallah/xer-reader/wiki#how-it-works)
 [Useful Links](http://code.google.com/p/xer-reader/#Useful_Links)
 [ChangeLog](http://code.google.com/p/xer-reader/#Change_Log)
 [Disclaimer](http://code.google.com/p/xer-reader/#Disclaimer)
